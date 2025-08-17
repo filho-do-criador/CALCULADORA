@@ -1,0 +1,195 @@
+body {
+    font-family: Arial, sans-serif;
+    color: black;
+    min-height: 100vh;
+    margin: 0;
+    
+    background-color: transparent;
+    background-image: url('/backgroun.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    /* A principal mudança: Esconde a barra de rolagem do corpo da página */
+    overflow: hidden; 
+}
+
+main {
+    flex-grow: 1;
+    background-color: transparent; /* Mantém o fundo transparente */
+    padding: 2rem; /* Adiciona espaçamento em toda a volta do contêiner principal */
+    box-shadow: none;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+h1 {
+    color: #e74c3c;
+    margin-bottom: 2rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem; /* Adiciona o espaçamento entre as colunas */
+    flex-grow: 1;
+    text-align: left;
+}
+
+.grid-item {
+    padding: 2rem;
+    /* Adiciona um fundo para a caixa ser visível */
+    background-color: transparent;
+    border-radius: 8px; /* Adiciona bordas arredondadas */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Adiciona sombra para dar profundidade */
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Otimiza a lista de crimes */
+.lista-crimes-container {
+    padding: 2rem; /* Adiciona espaçamento interno na caixa */
+    overflow-y: auto; /* Adiciona a barra de rolagem vertical */
+    max-height: 80vh; /* Define uma altura máxima para a caixa */
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-crimes {
+    flex-grow: 1;
+}
+
+/* ... mantenha o restante do seu CSS aqui ... */
+
+/* ... mantenha o restante do seu CSS aqui ... */
+
+/* ... mantenha o restante do seu CSS aqui ... */
+
+/* Ajuste o espaçamento interno das outras partes também */
+.rg-input-group, .crimes-policiais, .atenuantes-group, .resultados-finais {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+.crime {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #4a647d;
+}
+
+.crime:last-child {
+    border-bottom: none;
+}
+
+.crime label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    flex-grow: 1;
+}
+
+.crime input[type="checkbox"] {
+    margin-right: 1rem;
+    transform: scale(1.2);
+}
+
+.info-crime {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.9em;
+}
+
+.pena {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.artigo {
+    color: black;
+}
+
+.parte-4 {
+    display: flex;
+    flex-direction: column;
+}
+
+.atenuantes-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.atenuantes-group label {
+    display: block;
+    margin-top: 0.5rem;
+}
+
+.atenuantes-group input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.resultados-finais {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.resultado {
+    background-color:transparent;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+#pena-total, #fianca-total, #multa-total {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #2ecc71;
+    margin: 0;
+}
+
+#calcular-pena {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+#calcular-pena:hover {
+    background-color: #27ae60;
+}
+
+/* Otimização para telas menores */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ... (mantenha todo o seu CSS atual) ... */
+
+/* Estilo para a nova seção de crimes de abordagem */
+.crimes-policiais {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #4a647d;
+}
+
+.crimes-policiais h3 {
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+.crimes-policiais label {
+    display: block;
+    margin-top: 0.5rem;
+}

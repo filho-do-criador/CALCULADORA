@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA Willy Ferreira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1>CALCULADORA PENAL WILLY FERREIRA</h1>
+
+        <div class="grid-container">
+
+            <div class="grid-item parte-1">
+                <h2>Informações</h2>
+                <div class="rg-input-group">
+                    <label for="rg-preso">RG do Preso:</label>
+                    <input type="text" id="rg-preso" placeholder="Ex: 123456">
+                </div>
+                <div class="rg-input-group">
+                    <label for="rg-advogado">RG do Advogado:</label>
+                    <input type="text" id="rg-advogado" placeholder="Opcional">
+                </div>
+                <div class="rg-input-group">
+                    <label for="rg-policiais">RG dos Policiais:</label>
+                    <input type="text" id="rg-policiais" placeholder="Ex: 654321">
+                </div>
+
+                <div class="crimes-policiais">
+                    <h3>Crimes de Abordagem</h3>
+                    <label>
+                        <input type="checkbox" id="desobediencia-1" data-pena="25">
+                        Desobediência (Art. 1)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="desobediencia-2" data-pena="25">
+                        Desobediência (Art. 2)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="desobediencia-3" data-pena="25">
+                        Desobediência (Art. 3)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="desacato" data-pena="100">
+                        Desacato (Art. 4)
+                    </label>
+                </div>
+            </div>
+
+            <div class="grid-item lista-crimes-container">
+                <h2>Artigos</h2>
+                <div class="lista-crimes">
+                    </div>
+            </div>
+
+            <div class="grid-item parte-4">
+                <h2>Cálculo da Pena</h2>
+                <div class="calculo-container">
+                    <div class="atenuantes-group">
+                        <button id="copiar-btn">Copiar Informações</button>
+                        <h3>Atenuantes</h3>
+                        <label>
+                            <input type="checkbox" id="advogado-constituido">
+                            Advogado Constituído (-30%)
+                        </label>
+                        <label>
+                            <input type="checkbox" id="reu-confesso">
+                            Réu Confesso (-10%)
+                        </label>
+                        <label>
+                            <input type="checkbox" id="reu-primario">
+                            Réu Primário (-40%)
+                        </label>
+                    </div>
+                    <div class="resultados-finais">
+                        <div class="resultado">
+                            <h3>Pena Total</h3>
+                            <p id="pena-total">0 meses</p>
+                        </div>
+                        <div class="resultado">
+                            <h3>Fiança</h3>
+                            <p id="fianca-total">R$ 0</p>
+                        </div>
+                        <div class="resultado">
+                            <h3>Multa</h3>
+                            <p id="multa-total">R$ 0</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="calcular-pena">Calcular</button>
+            </div>
+      
+</div>
+
+        </div>
+
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
